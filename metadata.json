@@ -1,0 +1,6 @@
+{
+  "name": "Misión Navidad: Regreso al Futuro",
+  "description": "Postal navideña interactiva estilo videojuego retro inspirada en Regreso al Futuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

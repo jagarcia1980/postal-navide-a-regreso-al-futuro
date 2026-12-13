@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: 'Press Start 2P', monospace;
+    --font-retro: 'Chakra Petch', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-retro);
+    background-color: #07090f;
+    overflow-x: hidden;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-retro {
+  font-family: var(--font-retro);
+}
+
+/* Subtle CRT scanline overlay */
+.crt-scanlines {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.22) 50%
+  );
+  background-size: 100% 4px;
+}
+
+/* Brushed metal texture for DeLorean time circuit housing */
+.brushed-metal {
+  background-color: #4b4f56;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 1px,
+      rgba(0, 0, 0, 0.06) 1px,
+      rgba(0, 0, 0, 0.06) 2px
+    ),
+    linear-gradient(180deg, #5d626a 0%, #3d4046 50%, #4b4f55 100%);
+}
+
+@keyframes arcadeBlink {
+  0%, 49% {
+    opacity: 1;
+    box-shadow: 0 0 24px rgba(251, 191, 36, 0.8), 0 0 48px rgba(245, 158, 11, 0.45);
+    transform: scale(1);
+  }
+  50%, 100% {
+    opacity: 0.72;
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.35);
+    transform: scale(0.985);
+  }
+}
+
+.animate-arcade-blink {
+  animation: arcadeBlink 0.9s steps(2, end) infinite;
+}
+
+@keyframes neonStreakLeft {
+  0% {
+    transform: translate3d(0, -110%, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-12px, 120vh, 0);
+    opacity: 0.9;
+  }
+}
+
+@keyframes neonStreakRight {
+  0% {
+    transform: translate3d(0, -110%, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(12px, 120vh, 0);
+    opacity: 0.9;
+  }
+}
+
+@keyframes warpShake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  20% { transform: translate3d(-3px, 2px, 0); }
+  40% { transform: translate3d(3px, -2px, 0); }
+  60% { transform: translate3d(-2px, -3px, 0); }
+  80% { transform: translate3d(2px, 3px, 0); }
+}
+
+.animate-warp-shake {
+  animation: warpShake 0.14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-arcade-blink,
+  .animate-warp-shake {
+    animation: none !important;
+  }
+}
