@@ -1,6 +1,6 @@
 {
-  "name": "Misión Navidad: Regreso al Futuro",
-  "description": "Postal navideña interactiva estilo videojuego retro inspirada en Regreso al Futuro.",
+  "name": "Misión Navidad: Felices fiestas!",
+  "description": "La navidad está en peligro y solo un autentico ochentero podrá ayudar a doc a salvar las fiestas.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

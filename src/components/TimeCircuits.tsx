@@ -383,7 +383,7 @@ export const TimeCircuits: React.FC<TimeCircuitsProps> = ({
       {/* Header instruction */}
       <div className="text-center max-w-2xl">
         <p className="font-pixel text-xs sm:text-sm text-amber-300 tracking-wide leading-relaxed">
-          CONFIGURA LA FECHA DE DESTINO EN EL PANEL SUPERIOR
+          CONFIGURA LA FECHA DE DESTINO EN EL PANEL SUPERIOR Y PULSA EN <Zap className="w-5 h-5 fill-zinc-950 transition-transform group-hover:scale-110" /> ACELERAR! 
         </p>
       </div>
 

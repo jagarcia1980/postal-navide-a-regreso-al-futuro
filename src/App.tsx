@@ -15,7 +15,7 @@ type GameStage =
   | 'POSTCARD';
 
 const DIALOG_1_TEXT = 'Marty, tienes que venir conmigo, el futuro está en peligro!';
-const DIALOG_2_TEXT = 'Debo viajar al pasado y salvar la navidad, prepara el Delorean!';
+const DIALOG_2_TEXT = 'Debo viajar al pasado y salvar la navidad, prepara el Delorean y dame la señal para salir quemando ruedas!';
 
 interface ResilientImageProps {
   src: string;
@@ -423,7 +423,7 @@ export default function App() {
               className="max-w-xl text-center md:text-left"
             >
               <p className="font-retro text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-100 leading-relaxed tracking-wide text-balance">
-                Os deseo que podáis viajar en el tiempo por un rato y volver a vivir buenos momentos.{' '}
+                «Todo pasa y todo queda, pero lo nuestro es pasar». Os deseo que podáis viajar en el tiempo por un rato y volver a vivir buenos momentos.{' '}
                 <motion.span
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}

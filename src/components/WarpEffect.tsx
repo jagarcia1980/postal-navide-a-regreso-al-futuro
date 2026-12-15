@@ -272,7 +272,7 @@ export const WarpEffect: React.FC<WarpEffectProps> = ({ onComplete }) => {
       <div className="relative z-20 h-full w-full flex flex-col items-center justify-center px-4 text-center">
         <div className="bg-zinc-950/90 border-2 border-cyan-400/70 rounded-lg px-8 py-6 shadow-[0_0_45px_rgba(6,182,212,0.5)]">
           <p className="font-pixel text-[11px] sm:text-xs text-cyan-300 tracking-widest mb-4">
-            CONDENSADOR DE FLUJO ACTIVADO
+            CONDENSADOR DE FLUZO ACTIVADO
           </p>
           <div className="flex items-end justify-center gap-3">
             <div className="bg-black border-2 border-zinc-700 px-4 py-2.5 flex items-center gap-1.5 shadow-inner">
@@ -292,9 +292,9 @@ export const WarpEffect: React.FC<WarpEffectProps> = ({ onComplete }) => {
             </span>
           </div>
           <p className="mt-4 font-retro text-sm sm:text-base font-bold text-cyan-200 tracking-wider uppercase">
-            {speed >= 88
-              ? '¡88 MILLAS POR HORA! VIAJE EN EL TIEMPO INICIADO'
-              : 'ACELERANDO HACIA EL DESTINO TEMPORAL...'}
+            {speed <= 60
+              ? 'VIAJE EN EL TIEMPO INICIADO.. ¡Acelera hasta 88 MILLAS POR HORA! '
+              : 'ERROR! Sobrecarga en el sistema. Abortando...'}
           </p>
         </div>
       </div>
